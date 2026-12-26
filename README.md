@@ -1,4 +1,4 @@
-# WaterScope : wiki du projet
+# WaterScope
 
 WaterScope mesure la surface d'eau des lacs avec le satellite Sentinel-2, enregistre les mesures dans Elasticsearch et les analyse avec une API.
 
